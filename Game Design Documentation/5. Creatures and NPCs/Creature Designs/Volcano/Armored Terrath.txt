@@ -27,7 +27,7 @@ Minimal Innovation: Due to their isolationist nature, the Terrath have not advan
 Interaction with Other Species:
 
 Evolutionary History of the Armored Terrath:
-The Armored Terrath (Terrathus armatus) evolved from early hexapodiform ancestors that inhabited a variety of environments on Arathia. Over millions of years, the ancestors of the Armored Terrath, belonging to the Alata clade of the Dracos class, faced intense environmental pressures in volcanic regions. To survive, they developed thick, rock-like armor for protection against physical attacks and extreme heat. Their unique physiological trait of internal heat generation added an intimidating glow, enhancing their survival in fiery habitats. This adaptation, coupled with aggressive territorial behavior and an isolationist culture, helped them thrive despite technological stagnation. Today, the Armored Terrath is a formidable species, perfectly adapted to its volcanic environment, playing a crucial role in maintaining the ecosystem's balance.
+The Armored Terrath (Cinerepleura armatus) evolved from early hexapodiform ancestors that inhabited a variety of environments on Arathia. Over millions of years, the ancestors of the Armored Terrath, belonging to the Quadripes clade of the Dracos class, faced intense environmental pressures in volcanic regions. To survive, they developed thick, rock-like armor for protection against physical attacks and extreme heat. Their unique physiological trait of internal heat generation added an intimidating glow, enhancing their survival in fiery habitats. This adaptation, coupled with aggressive territorial behavior and an isolationist culture, helped them thrive despite technological stagnation. Today, the Armored Terrath is a formidable species, perfectly adapted to its volcanic environment, playing a crucial role in maintaining the ecosystem's balance.
 
 Challengers: The Terrath primarily challenge the Arak'rii for dominance in volcanic regions and the skies above. Their territorial nature makes them formidable opponents.
 Potential Allies: While they prefer minimal interaction, the Terrath can potentially be brought into the fold of allies. Doing so requires overcoming significant cultural and communication barriers, adding to the player's challenges.
@@ -44,15 +44,17 @@ Additional Feature: Diverse adaptations for various environmental niches
 Class: Dracos
 
 Diagnostic Feature: Six-limbed creatures with horn-like antennae organs controlling various biological functions
-Clade: Alata
+Clade: Quadripes
 
-Diagnostic Feature: Two arms, two legs, and two wings, adapted for flight
-Family: Draconanthropidae
+Diagnostic Feature: Four limbs for locomotion and two specialized limbs for additional functions
+Order: Goliathiformes
 
-Diagnostic Feature: Dragonic humanoid creatures with specialized abilities
-Genus: Terrathus
+Family: Terraglyphae
+
+The Armored Terrath and Arak'rii (Sapidracon guardianis) share this family and all higher ranks, but belong to distinct genera and species.
+Genus: Cinerepleura
 
 Diagnostic Feature: Heavily armored, glowing with internal heat, adapted to volcanic environments
-Species: Terrathus armatus
+Species: Cinerepleura armatus
 
 Common Name: Armored Terrath
